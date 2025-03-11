@@ -1,3 +1,1 @@
->[!NOTE]
->
->This is a standard NOTE block.
+Qa - Rose Dias
