@@ -1,1 +1,4 @@
-Welcome to the .github wiki!
+>[!NOTE]
+>
+>This is a standard NOTE block.
+
